@@ -4,6 +4,13 @@
 
 > Official code repository for **MeCo**, accepted to **Interspeech 2026**.
 
+<p align="center">
+  <img src="fig/Illustration of MeCo.png?v=2" alt="MeCO figure" width="70%">
+</p>
+<p align="center">
+  <em>Overview of discriminative separator, MeCo</em>
+</p>
+
 MeCo is a one-step generative **corrector** for multi-channel joint speech separation,
 denoising, and dereverberation. Given the imperfect estimate of a discriminative
 separator, MeCo learns a **conditional average velocity field** (Mean Flows) that maps
@@ -13,6 +20,13 @@ heuristic trajectory truncation.
 
 To maximize one-step performance, MeCo is trained with **Data-Space Optimization (DSO)**,
 which combines:
+
+<p align="center">
+  <img src="fig/Overview of DSO.png?v=2" alt="MeCO figure" width="80%">
+</p>
+<p align="center">
+  <em>Overview of DSO</em>
+</p>
 
 - an **xr-loss** that scales the velocity-matching loss by the squared displacement
   interval (∆²), serving as a generative objective for natural human-listening quality
